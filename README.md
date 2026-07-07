@@ -119,5 +119,4 @@ Eurostat's [open data licence](https://ec.europa.eu/eurostat/about-us/policies/c
 
 ---
 
-*Built by Stergios Ziliaskopoulos, 2026 — business analyst learning the full
-BI workflow in depth. Feedback welcome.*
+*Built by Stergios Ziliaskopoulos, 2026 — business analysis EU project. Feedback welcome.*
