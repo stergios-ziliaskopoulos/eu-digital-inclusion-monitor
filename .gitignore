@@ -1,0 +1,10 @@
+# Raw Eurostat TSVs are large and re-downloadable (see README "Reproducing")
+raw/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS noise
+Thumbs.db
+.DS_Store
